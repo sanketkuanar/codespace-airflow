@@ -1,2 +1,2 @@
 # codespace-airflow
-Auth system designed in codespace
+Running airflow and docker containers using github codespace
